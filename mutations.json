@@ -191,11 +191,11 @@
     "valid": false,
     "purifiable": false
   },
-  {                                                                                                                                                                                                                
-    "type": "mutation",                                                                                                                                                                                            
-    "id": "CANINE_EARS",                                                                                                                                                                                           
-    "copy-from": "CANINE_EARS",                                                                                                                                                                                    
-    "extend": { "category": [ "MILK" ] }                                                                                                                                                                           
+  {
+    "type": "mutation",
+    "id": "CANINE_EARS",
+    "copy-from": "CANINE_EARS",
+    "extend": { "category": [ "MILK" ] }
   },
   {
     "type": "mutation",
