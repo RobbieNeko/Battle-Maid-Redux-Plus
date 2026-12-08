@@ -193,8 +193,8 @@
   },
   {
     "type": "mutation",
-    "id": "CATTLE_EARS",
-    "copy-from": "CATTLE_EARS",
+    "id": "CANINE_EARS",
+    "copy-from": "CANINE_EARS",
     "extend": { "category": [ "MILK" ] }
   },
   {
@@ -289,12 +289,6 @@
     "type": "mutation",
     "id": "DEFT",
     "copy-from": "DEFT",
-    "extend": { "category": [ "MAID" ] }
-  },
-  {
-    "type": "mutation",
-    "id": "SQUEAMISH",
-    "copy-from": "SQUEAMISH",
     "extend": { "category": [ "MAID" ] }
   },
   {
